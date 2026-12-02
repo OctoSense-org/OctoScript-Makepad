@@ -3,7 +3,7 @@
   "repositories": {
     "makepad": {
       "url": "https://github.com/OctoSense-org/makepad.git",
-      "revision": "9221c691338c2b15219ee7aaec548c053208bb81"
+      "revision": "39239659ec217d34659ccccea12860555799640f"
     },
     "octoscript": {
       "url": "https://github.com/OctoSense-org/Octoscript.git",
