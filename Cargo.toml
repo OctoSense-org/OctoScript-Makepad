@@ -17,8 +17,8 @@ members = [
 
 # runtime.json is the source contract shared by every OctoSense application.
 [workspace.dependencies]
-makepad-widgets = { git = "https://github.com/OctoSense-org/makepad.git", rev = "c21ebc45547127ddb2af3a45ab454d39d2801c37" }
-makepad-script = { git = "https://github.com/OctoSense-org/makepad.git", rev = "c21ebc45547127ddb2af3a45ab454d39d2801c37" }
+makepad-widgets = { git = "https://github.com/OctoSense-org/makepad.git", rev = "068861b144c108a7a1324ebe490f81ee4735e3cc" }
+makepad-script = { git = "https://github.com/OctoSense-org/makepad.git", rev = "068861b144c108a7a1324ebe490f81ee4735e3cc" }
 # The VM-independent Octoscript node model, from the Octoscript repo itself.
 octoscript-ui-l0 = { git = "https://github.com/OctoSense-org/Octoscript.git", rev = "2e37d9e657a246f16718d9a475e167ccd2d5b5fa" }
 
